@@ -1,0 +1,33 @@
+{
+  "enable_multiplayer": {
+    "type": "bool",
+    "description": "是否启用多人竞技模式（群内双人实时对战）。关闭后仅保留单人模式。",
+    "hint": "多人模式包含房间状态机与计时，建议群聊场景开启。",
+    "default": true
+  },
+  "default_bo": {
+    "type": "string",
+    "description": "多人默认局制（建房未指定时生效）。",
+    "hint": "BO1=1胜制, BO3=2胜制, BO5=3胜制。",
+    "default": "BO3",
+    "options": ["BO1", "BO3", "BO5"]
+  },
+  "round_seconds": {
+    "type": "int",
+    "description": "多人每局限时秒数（共鸣者固定 90 秒，一般无需修改）。",
+    "hint": "超时本局判平局并进入下一局。",
+    "default": 90
+  },
+  "max_guesses": {
+    "type": "int",
+    "description": "单人 / 多人每局猜测次数（共鸣者固定 4 次，一般无需修改）。",
+    "hint": "次数用完仍未全绿则本局失败。",
+    "default": 4
+  },
+  "platform": {
+    "type": "string",
+    "description": "用于构造群消息主动推送的 platform 标识（超时提示用）。",
+    "hint": "OneBot(QQ) 一般为 aiocqhttp；如推送异常可改用实际适配器名。",
+    "default": "aiocqhttp"
+  }
+}

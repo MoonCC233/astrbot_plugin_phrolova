@@ -1,0 +1,7 @@
+name: astrbot_plugin_phrolova
+display_name: 弗一把（鸣潮版）
+desc: 鸣潮猜共鸣者小游戏插件（类 Wordle 文字猜角色），支持单人游玩与群内双人实时竞技。
+version: v1.0.0
+author: MoonCC233
+repo: https://github.com/MoonCC233/astrbot_plugin_phrolova
+astrbot_version: ">=4.16,<5"
